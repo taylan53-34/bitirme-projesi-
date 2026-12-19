@@ -14,3 +14,4 @@ A lightweight, offline local web application (~0 TL direct cost) built with Pyth
 ## How to Run
 ```bash
 python3 app.py
+On Windows, use python app.py.
